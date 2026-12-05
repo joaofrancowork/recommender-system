@@ -2,8 +2,10 @@
 
 [![CI](https://github.com/joaofrancowork/recommender-system/actions/workflows/ci.yml/badge.svg)](https://github.com/joaofrancowork/recommender-system/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12-black)
-![Coverage](https://img.shields.io/badge/coverage-99%25-black)
 ![License](https://img.shields.io/badge/license-MIT-black)
+
+> **Origin.** A study project to learn recommender systems properly, from matrix factorisation written by hand to temporal evaluation.
+> Built in November 2026 with Claude Code as a pair programmer: I set the problem, design and evaluation, reviewed the code and ran every experiment on my own machine. Open [issues](https://github.com/joaofrancowork/recommender-system/issues) list what comes next.
 
 Movie recommendations on MovieLens (100k ratings, 610 users, 9.7k movies), from a popularity
 baseline to a **hybrid of implicit ALS and content embeddings**. ALS is implemented from scratch
